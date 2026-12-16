@@ -1,16 +1,13 @@
-# for n in range(1, 15):
-#     # controlla se n è dispari
-#     if n % 2 != 0:
-#         print(n)
-#         for p in range(3):
-#             print("Stocazzo", n)
-#     if n > 8:
-#         print("Bastadi chiamo da Reggioemilia", n)
-#     if n % 2 == 0 and n <= 8:
-#         print("A Paolo")
-# Compito a casa: Stampa le tabelline dall'1 al 10
+import random
 
-# scrive in ordine le tabelline dall'uno al dieci
-for n in range(1, 11):
-    for k in range(1, 11):
-        print(n, " x ", k, " = ", n * k)
+x = random.randint(1, 20)
+for k in range(1, 4):
+    n = int(input("Che numero è stato scelto casualmente? "))
+    if n == x:
+        print("Sei un fottuto sensitivo")
+        break
+    else:
+        if k <= 2:
+            print("Prova di nuovo!")
+        else:
+            print("Non ci siamo proprio... il numero era", x)
